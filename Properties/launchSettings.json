@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "PracticeWork8 (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "PracticeWork8 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
